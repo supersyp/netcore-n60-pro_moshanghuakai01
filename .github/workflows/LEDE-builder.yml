@@ -11,6 +11,8 @@
 #
 
 name: LEDE-builder
+permissions:
+  contents: write
 
 on:
   repository_dispatch:
